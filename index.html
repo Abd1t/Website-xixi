@@ -77,65 +77,78 @@
         .navbar-container {
             max-width: 1024px;
             margin: 0 auto;
-            padding: 0 16px;
-            height: 68px;
+            padding: 0 12px;
+            height: 64px;
             display: flex;
             align-items: center;
             justify-content: space-between;
-            gap: 8px;
+            gap: 6px;
         }
 
         .brand-link {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 6px;
             text-decoration: none;
+            flex-shrink: 0;
         }
 
         .brand-badge {
-            width: 34px;
-            height: 34px;
-            border-radius: 8px;
+            width: 30px;
+            height: 30px;
+            border-radius: 7px;
             background-color: #1B6B46;
             color: #FFFFFF;
             font-family: var(--font-mono);
             font-weight: 700;
-            font-size: 14px;
+            font-size: 12px;
             display: flex;
             align-items: center;
             justify-content: center;
+            flex-shrink: 0;
         }
 
         .brand-text {
             font-family: var(--font-mono);
             font-weight: 700;
-            font-size: 13px;
-            letter-spacing: 0.06em;
+            font-size: 11px;
+            letter-spacing: 0.03em;
             color: var(--accent-green);
+            white-space: nowrap;
+        }
+
+        .nav-center {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
         }
 
         .group-pill {
+            display: inline-block;
             font-family: var(--font-mono);
-            font-size: 12px;
+            font-size: 10.5px;
             font-weight: 700;
-            letter-spacing: 0.08em;
+            letter-spacing: 0.04em;
             text-transform: uppercase;
-            padding: 5px 12px;
+            padding: 4px 9px;
             border-radius: 999px;
             background-color: var(--accent-soft);
             color: var(--accent-green);
             border: 1px solid rgba(27, 107, 70, 0.25);
+            white-space: nowrap;
         }
 
         .nav-controls {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
+            flex-shrink: 0;
         }
 
         .btn-icon {
-            min-width: 40px;
-            min-height: 40px;
+            min-width: 36px;
+            min-height: 36px;
             border-radius: 8px;
             border: 1px solid var(--border-color);
             background-color: var(--bg-card);
@@ -151,19 +164,20 @@
         }
 
         .btn-lang {
-            min-height: 40px;
-            padding: 6px 12px;
+            min-height: 36px;
+            padding: 5px 9px;
             border-radius: 8px;
             border: none;
             background-color: #1B6B46;
             color: #FFFFFF;
             font-family: var(--font-mono);
-            font-size: 13px;
+            font-size: 12px;
             font-weight: 700;
             display: flex;
             align-items: center;
-            gap: 6px;
+            gap: 4px;
             cursor: pointer;
+            white-space: nowrap;
         }
 
         .btn-lang:hover {
@@ -171,13 +185,13 @@
         }
 
         .icon-svg {
-            width: 20px;
-            height: 20px;
+            width: 18px;
+            height: 18px;
         }
 
         .icon-svg-sm {
-            width: 16px;
-            height: 16px;
+            width: 14px;
+            height: 14px;
         }
 
         /* MAIN CONTAINER & HERO */
@@ -587,7 +601,61 @@
 
         /* RESPONSIF DESKTOP / TABLET */
         @media (min-width: 768px) {
-            .navbar-container,
+            .navbar-container {
+                padding-left: 24px;
+                padding-right: 24px;
+                height: 68px;
+                gap: 8px;
+            }
+
+            .brand-link {
+                gap: 10px;
+            }
+
+            .brand-badge {
+                width: 34px;
+                height: 34px;
+                border-radius: 8px;
+                font-size: 14px;
+            }
+
+            .brand-text {
+                font-size: 13px;
+                letter-spacing: 0.06em;
+            }
+
+            .group-pill {
+                font-size: 12px;
+                letter-spacing: 0.08em;
+                padding: 5px 12px;
+            }
+
+            .nav-controls {
+                gap: 8px;
+            }
+
+            .btn-icon {
+                min-width: 40px;
+                min-height: 40px;
+            }
+
+            .btn-lang {
+                min-height: 40px;
+                padding: 6px 12px;
+                font-size: 13px;
+                gap: 6px;
+            }
+
+            .icon-svg {
+                width: 20px;
+                height: 20px;
+            }
+
+            .icon-svg-sm {
+                width: 16px;
+                height: 16px;
+            }
+
             .main-container {
                 padding-left: 24px;
                 padding-right: 24px;
@@ -765,7 +833,7 @@
                 en: "Main Entrance & Green Open Space Identity of Suropati Park"
             },
             summary: {
-                id: "Penanda utama Taman Suropati (berdiri sejak zaman Belanda bernama Burgemeester Bisschopplein) sebagai 'Taman Persahabatan Seniman ASEAN', salah satu taman terbaik di Jakarta dengan fasilitas WiFi hingga 100 Mbps.",
+                id: "Penanda utama Taman Suropati (berdiri sejak zaman Belanda bernama Burgemeester Bisschopplein) sebagai 'Taman Persahabatan Seniman ASEAN', salah satu taman terbaik di Jakarta dengan fasilitas Wifi hingga 100 Mbps.",
                 en: "The main landmark of Suropati Park (established in the Dutch era as Burgemeester Bisschopplein) as the 'Park of ASEAN Artists Friendship', one of Jakarta's finest parks equipped with WiFi up to 100 Mbps."
             },
             fullText: {
